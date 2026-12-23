@@ -25,6 +25,8 @@ RIP has no built-in awareness of anything outside the networks explicitly advert
 
 ## 🗺️ Network Topology
 
+![Network topology](images/topology.png)
+
 ```
    Loopback1: 10.1.1.1/32
    Loopback2: 20.1.1.1/32          1.1.1.0/24              2.1.1.0/24
@@ -199,6 +201,34 @@ Ping statistics for 192.168.1.2: Sent = 4, Received = 3, Lost = 1 (25% loss)
 - Cisco Packet Tracer
 - Cisco IOS (RIPv2, Static Routing, Loopback Interfaces)
 - `show ip route`, `traceroute`, `ping`, `default-information originate`, `ip route`
+
+---
+
+## 📸 Screenshots
+
+**R2 configuration**
+
+![R2 configuration](images/01-r2-configuration.png)
+
+**IP route**
+
+![IP route](images/02-ip-route.png)
+
+**R1 IP route**
+
+![R1 IP route](images/03-r1-ip-route.png)
+
+**IP route**
+
+![IP route](images/04-ip-route.png)
+
+**R3 traceroute**
+
+![R3 traceroute](images/05-r3-traceroute.png)
+
+**Ping**
+
+![Ping](images/06-ping.png)
 
 ---
 
